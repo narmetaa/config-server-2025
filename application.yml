@@ -1,0 +1,13 @@
+global:
+ message: welcome global micro services ::
+logging:
+ level:
+  root: INFO
+managment:
+ endpoints:
+  web:
+  exposure:
+    include:health,info,refresh
+endpoint:
+ health:
+  show-details:always
